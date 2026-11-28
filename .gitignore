@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.class
+*.jar
+*.dex
+*.apk
+*.pem
+*.pk8
+*.jks
+*.p12
+*.keystore
+*.log
+/tools/
+/dist/
